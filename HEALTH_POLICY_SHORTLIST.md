@@ -22,14 +22,14 @@ Every Composio skill needs the Rube MCP server connected (`https://rube.app/mcp`
 |---|---|
 | [`census-bureau-automation`](composio-skills/census-bureau-automation/) | ACS and other Census data: uninsured rates, income and poverty, demographics by state or county |
 | [`semanticscholar-automation`](composio-skills/semanticscholar-automation/) | Searching the academic literature for evidence reviews and the citations behind a brief |
-| [`googlebigquery-automation`](composio-skills/googlebigquery-automation/) | Running SQL on datasets too large for a spreadsheet, such as claims or provider files your team has loaded into BigQuery |
+| [`googlebigquery-automation`](composio-skills/googlebigquery-automation/) | Running SQL on datasets too large for a spreadsheet, such as claims or provider files your team has loaded into BigQuery. It queries BigQuery through Metabase, so it also needs a Metabase instance connected to your BigQuery data. |
 | [`news-api-automation`](composio-skills/news-api-automation/) | Regulatory and legislative watch: pulling recent coverage of a proposed rule, bill or state action by keyword |
 | One web-research tool: [`tavily`](composio-skills/tavily-automation/), [`exa`](composio-skills/exa-automation/), [`perplexityai`](composio-skills/perplexityai-automation/) or [`firecrawl`](composio-skills/firecrawl-automation/) | Fast scans of agency guidance, state actions and stakeholder statements. Pick one; they overlap heavily. Firecrawl is best when you need the full text of a specific page, such as a CMS fact sheet. |
 | Your office suite: [`googledocs`](composio-skills/googledocs-automation/), [`googledrive`](composio-skills/googledrive-automation/), [`googleslides`](composio-skills/googleslides-automation/), [`googlecalendar`](composio-skills/googlecalendar-automation/) **or** [`excel`](composio-skills/excel-automation/), [`share_point`](composio-skills/share_point-automation/) | Reading and filing work where it already lives |
 | [`survey-monkey-automation`](composio-skills/survey-monkey-automation/) | Stakeholder and coalition surveys |
 | [`fireflies-automation`](composio-skills/fireflies-automation/) | Pulling meeting transcripts; pairs with `meeting-insights-analyzer` below |
 
-There is no dedicated Composio skill here for Gmail, Outlook or Notion. Use the general [`connect`](connect/) or [`connect-apps`](connect-apps/) skill, which reaches those apps and Slack through the same Composio connection.
+There is no dedicated Composio skill here for Gmail, Outlook or Notion. The general [`connect-apps`](connect-apps/) skill reaches those apps and Slack, but it sets up separately from Rube: it needs the `composio-toolrouter` plugin and a free Composio API key. [`connect`](connect/) is the same idea for developers building their own agent with the Composio SDK.
 
 ## Tier 3: Occasional skills
 
